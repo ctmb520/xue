@@ -1,0 +1,42 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icon128.plasmo.3c1ed2d2.png",
+         "16": "icon16.plasmo.6c567d50.png",
+         "32": "icon32.plasmo.76b92899.png",
+         "48": "icon48.plasmo.aced7582.png",
+         "64": "icon64.plasmo.8bb5e6e0.png"
+      },
+      "default_popup": "popup.html"
+   },
+   "author": "xueqiuzuhe",
+   "background": {
+      "service_worker": "static/background/index.js"
+   },
+   "declarative_net_request": {
+      "rule_resources": [ {
+         "enabled": true,
+         "id": "ruleset_1",
+         "path": "rules_1.9fca873a.json"
+      } ]
+   },
+   "description": "组合调仓实时通知，组合榜单一键查看。股票基金行情看点，迷你模式灰色模式红绿切换。",
+   "host_permissions": [ "https://*/*", "http://*/*" ],
+   "icons": {
+      "128": "icon128.plasmo.3c1ed2d2.png",
+      "16": "icon16.plasmo.6c567d50.png",
+      "32": "icon32.plasmo.76b92899.png",
+      "48": "icon48.plasmo.aced7582.png",
+      "64": "icon64.plasmo.8bb5e6e0.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy6Ths8T8UWSL8KwOGzj1Myo4rRtiEHCwFStzEiroW8+exqxyGnsPcDP1tLIhlREvYBP+awfH2C9L1zMlbD7M1Rj2OqVs31rT3GtNzssj+QVrq2Dbq/a/v83wt8lbxJlLgjV5gz8xux2fuscO5pyLsf0b0YhBhzWpD4W3/6wXpmRi9cDhFgp+zpqbmTxJw2r01Q231xFz+C8jfbdZDDREpPMwNpL9nFrS4K7pOQqY3tdgDpeJg9mb4o/Pr271qOzH7VuSu18r7YNSVjBq2jOmKj8jy10jW7oAP4Pn3rW2jFMFsbfgedwb+ZyJVNIhedoLV4EVy+xhForidFrHxNXq8wIDAQAB",
+   "manifest_version": 3,
+   "name": "雪球组合助手 - 跟着大佬做投资（投机）",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options.html"
+   },
+   "permissions": [ "storage", "declarativeNetRequest", "cookies", "notifications", "identity" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "0.1.2"
+}
